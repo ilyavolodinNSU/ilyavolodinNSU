@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=UnifrakturMaguntia&size=40&pause=1000&color=E7E7E7&center=true&vCenter=true&repeat=false&random=true&width=1000&lines=Stay+hungry.+Stay+foolish."/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Rubik+Glitch&size=40&pause=1000&color=E7E7E7&center=true&vCenter=true&repeat=false&random=true&width=1000&lines=Stay+hungry.+Stay+foolish."/>
 </p>
 
 <p align="center">
